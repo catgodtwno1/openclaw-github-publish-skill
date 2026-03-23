@@ -82,7 +82,7 @@ bash scripts/batch-publish.sh ~/.openclaw/workspace/export/
 
 | 仓库 | 说明 |
 |------|------|
-| [openclaw-five-layer-memory-skill](https://github.com/catgodtwno1/openclaw-five-layer-memory-skill) | 五层记忆栈 OpenClaw Skill |
+| [ops-five-layer-memory](https://github.com/catgodtwno1/ops-five-layer-memory) | 五层记忆栈 OpenClaw Skill |
 | [openclaw-five-layer-memory-stack](https://github.com/catgodtwno1/openclaw-five-layer-memory-stack) | 五层记忆栈研究笔记与架构文档 |
 | [openclaw-cognee-rollout](https://github.com/catgodtwno1/openclaw-cognee-rollout) | Cognee 部署指南与 sidecar 共存修复 |
 | [openclaw-memos-server](https://github.com/catgodtwno1/openclaw-memos-server) | MemOS 服务端部署与插件开发 |

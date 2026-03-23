@@ -1,5 +1,5 @@
 ---
-name: github-publish-skill
+name: ops-github-publish
 description: Publish or update OpenClaw skills and projects to GitHub public repositories with automatic sanitization. Use when user says "push to GitHub", "publish to GitHub", "create a public repo", "update the repo", "推送到 GitHub", "发布公库", "建公仓", "更新仓库". Also handles desensitization scanning for API keys, private IPs, local paths, and credentials before any push.
 ---
 
